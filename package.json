@@ -1,0 +1,13 @@
+{
+  "name": "@solarluminea/dead-links",
+  "version": "1.0.0",
+  "description": "Fast CLI to find broken links in Markdown files. Zero dependencies.",
+  "main": "index.js",
+  "bin": { "dead-links": "./index.js" },
+  "scripts": { "test": "node test.js" },
+  "keywords": ["markdown", "links", "broken-links", "cli", "docs", "zero-dependency", "ci"],
+  "author": "Nicolas Pavlovič <solar@luminea.sk>",
+  "license": "MIT",
+  "repository": { "type": "git", "url": "git+https://github.com/solarluminea/dead-links.git" },
+  "engines": { "node": ">=14" }
+}
